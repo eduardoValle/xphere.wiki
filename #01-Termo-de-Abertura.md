@@ -34,7 +34,7 @@ Logo, garantimos que o marketing da loja seja feito de maneira “gratuita” pe
  * Definição dos equipamentos a serem utilizados no projeto: 21 de agosto de 2015
  * Pesquisa de preços de equipamentos: 22 a 25 de agosto de 2015
  * Compra dos equipamentos a serem utilizados: início de setembro de 2015
-*Desenvolvimento
+* Desenvolvimento
  * Início do desenvolvimento do software de acordo com as tarefas delimitadas: início de setembro de 2015
  * Preparação do ambiente físico: 15 a 30 de setembro de 2015
  * Início das configurações de rede: início de outubro de 2015
