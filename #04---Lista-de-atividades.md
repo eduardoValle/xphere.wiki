@@ -4,9 +4,6 @@
 ##PROJETO XPHERE ROUTER
 ####LISTA DE ATIVIDADES
 ***
-##TÍTULO DO PROJETO
-####Xphere Access Point
-***
 ####ELABORADOR DO DOCUMENTO
 Giselle Cirino
 ***
