@@ -7,10 +7,10 @@
 ####ELABORADOR DO DOCUMENTO
 Giselle Cirino
 ***
-GERENTE DE PROJETO
+GERENTE DE PROJETO  
 Luiz Eduardo do Valle
 ***
-ESTÁGIO DO DOCUMENTO
+ESTÁGIO DO DOCUMENTO  
 Concluído  
 Data: 07/09/2015
 ***
