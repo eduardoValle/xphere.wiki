@@ -4,8 +4,8 @@
 Xphere Access Point
 ***
 ####PESSOAS QUE ELABORARAM O DOCUMENTO
-Alexandre Fagundes
-Thiago Luiz
+Alexandre Fagundes  
+Thiago Luiz  
 Luiz Eduardo
 ***
 ####DESCRIÇÃO BÁSICA DO PROJETO
@@ -50,5 +50,5 @@ Usar do benefício que o estabelecimento comercial concede a seus clientes, ness
 Não foram feitas alteração até o atual estado do projeto.
 												
 ####APROVAÇÕES
-Vinicius Maciel: Patrocinador 
+Vinicius Maciel: Patrocinador   
 Luiz Eduardo do Valle: Gerente de Projetos
